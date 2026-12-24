@@ -1,6 +1,6 @@
 # Perpetual DEX Smart Contract
 
-A comprehensive Solana smart contract for perpetual futures trading with orderbook, margin trading, and leverage support. Similar to Axiom.trade functionality, this contract enables decentralized perpetual trading on Solana. Feel free to reach out of me when you have any question [Telegram: https://t.me/DevCutup, Whatsapp: https://wa.me/13137423660].
+A comprehensive Solana smart contract for perpetual futures trading with orderbook, margin trading, and leverage support. Similar to Axiom.trade functionality, this contract enables decentralized perpetual trading on Solana. Feel free to reach out of me when you have any question [Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com].
 
 ## Overview
 
@@ -344,6 +344,7 @@ The contract can be configured through the `initialize` instruction:
 
 ## Contact Information
 
+- **Gmail**: [Contact via Email](devcutup@gmail.com)
 - **X (Twitter)**: [@devcutup](https://twitter.com/devcutup)
-- **Telegram**: [@DevCutup](https://t.me/DevCutup)
-- **WhatsApp**: [Contact via WhatsApp](https://wa.me/13137423660)
+- **Telegram**: [@JanusCutup](https://t.me/JanusCutup)
+- **WhatsApp**: [Contact via WhatsApp](https://wa.me/18107102100)
